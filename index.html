@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Styling</title>
+    <link rel="stylesheet" href="scss/style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <main>
+      <section class="stacked-cards">
+        <div class="card-container">
+          <div class="card card-1" data-index="0">
+            <div class="img-div">
+              <img
+                src="assets/card-1.jpg"
+                alt="photo of a panda"
+                class="card-img"
+              />
+            </div>
+            <h2 class="card-heading">Panda</h2>
+            <p class="card-para">
+              The above image is a panda. It is a highly specialized animal,
+              with unique adaptations. The panda's thick, wooly coat keeps it
+              warm in the cool forests of its habitat.
+            </p>
+          </div>
+          <div class="card card-2" data-index="1">
+            <div class="img-div">
+              <img
+                src="assets/card-2.jpg"
+                alt="photo of a giraffe"
+                class="card-img"
+              />
+            </div>
+            <h2 class="card-heading">Giraffe</h2>
+            <p class="card-para">
+              The above image is a giraffe. The distinguishing characteristics
+              of giraffes are their extremely long neck and legs, horn-like
+              ossicones, and spotted coat patterns.
+            </p>
+          </div>
+          <div class="card card-3" data-index="2">
+            <div class="img-div">
+              <img
+                src="assets/card-3.jpg"
+                alt="photo of a dog"
+                class="card-img"
+              />
+            </div>
+            <h2 class="card-heading">Dog</h2>
+            <p class="card-para">
+              The above image is a dog. Dogs have been bred for desired
+              behaviors, sensory capabilities, and physical attributes.
+            </p>
+          </div>
+          <div class="card card-4" data-index="3">
+            <div class="img-div">
+              <img
+                src="assets/card-4.jpg"
+                alt="photo of a cat"
+                class="card-img"
+              />
+            </div>
+            <h2 class="card-heading">Cat</h2>
+            <p class="card-para">
+              The above image is a cat. It is a member of Felidae, the family of
+              mammals in the order Carnivora also colloquially referred to as
+              cats.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="pricing">
+        <div class="pricing__container">
+          <article class="pricing-card pricing-card--basic">
+            <div class="pricing-card__price">
+              <span class="dollar">$</span>29
+            </div>
+
+            <div class="pricing-card__title">
+              <span class="underline"></span>
+              <h2 class="heading">Basic</h2>
+              <span class="underline"></span>
+            </div>
+
+            <ul class="pricing-card__features">
+              <li>
+                One Selected Template
+                <span class="check">✓</span>
+              </li>
+              <li>
+                100% Responsive Design
+                <span class="check">✓</span>
+              </li>
+              <li>
+                Credit Remove Permission
+                <span class="cross">×</span>
+              </li>
+              <li>
+                Lifetime Template Updates
+                <span class="cross">×</span>
+              </li>
+            </ul>
+
+            <button class="pricing-card__button">Purchase</button>
+          </article>
+
+          <article class="pricing-card pricing-card--premium">
+            <div class="pricing-card__ribbon">RECOMMEND</div>
+
+            <div class="pricing-card__price">
+              <span class="dollar">$</span>59
+            </div>
+
+            <div class="pricing-card__title">
+              <span class="underline"></span>
+              <h2 class="heading">Premium</h2>
+              <span class="underline"></span>
+            </div>
+
+            <ul class="pricing-card__features">
+              <li>
+                Five Existing Templates
+                <span class="check">✓</span>
+              </li>
+              <li>
+                100% Responsive Design
+                <span class="check">✓</span>
+              </li>
+              <li>
+                Credit Remove Permission
+                <span class="check">✓</span>
+              </li>
+              <li>
+                Lifetime Template Updates
+                <span class="cross">×</span>
+              </li>
+            </ul>
+
+            <button class="pricing-card__button">Purchase</button>
+          </article>
+
+          <article class="pricing-card pricing-card--ultimate">
+            <div class="pricing-card__price">
+              <span class="dollar">$</span>99
+            </div>
+
+            <div class="pricing-card__title">
+              <span class="underline"></span>
+              <h2 class="heading">Ultimate</h2>
+              <span class="underline"></span>
+            </div>
+
+            <ul class="pricing-card__features">
+              <li>
+                All Existing Templates
+                <span class="check">✓</span>
+              </li>
+              <li>
+                100% Responsive Design
+                <span class="check">✓</span>
+              </li>
+              <li>
+                Credit Remove Permission
+                <span class="check">✓</span>
+              </li>
+              <li>
+                Lifetime Template Updates
+                <span class="check">✓</span>
+              </li>
+            </ul>
+
+            <button class="pricing-card__button">Purchase</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="magazine">
+        <h2 class="heading-mag">Flex Implementation</h2>
+        <section class="featured-box">
+          <a href="#" class="featured-box__card">
+            <img src="assets/card-1.jpg" alt="" class="featured-box__img" />
+            <div class="featured-box__overlay">
+              <span class="featured-box__date">Sep 02, 2019</span>
+              <p class="featured-box__text">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum quibusdam harum quod sapiente consequatur perferendis.
+              </p>
+            </div>
+          </a>
+
+          <a href="#" class="featured-box__card">
+            <img src="assets/card-2.jpg" alt="" class="featured-box__img" />
+            <div class="featured-box__overlay">
+              <span class="featured-box__date">Sep 02, 2019</span>
+              <p class="featured-box__text">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet perspiciatis fugiat tempore ut, ullam alias.
+              </p>
+            </div>
+          </a>
+
+          <a href="#" class="featured-box__card">
+            <img src="assets/card-3.jpg" alt="" class="featured-box__img" />
+            <div class="featured-box__overlay">
+              <span class="featured-box__date">Sep 02, 2019</span>
+              <p class="featured-box__text">
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Totam harum explicabo placeat nemo quisquam praesentium nostrum id eveniet ducimus!
+              </p>
+            </div>
+          </a>
+
+          <a href="#" class="featured-box__card">
+            <img src="assets/card-4.jpg" alt="" class="featured-box__img" />
+            <div class="featured-box__overlay">
+              <span class="featured-box__date">Sep 02, 2019</span>
+              <p class="featured-box__text">
+                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dignissimos ducimus ab in aliquam delectus reprehenderit voluptatem voluptates quisquam repudiandae architecto!
+              </p>
+            </div>
+          </a>
+        </section>
+
+        <section class="content-wrapper">
+          <div class="recent-posts">
+            <h2 class="recent-posts__title">Recent Posts</h2>
+
+            <a href="#" class="recent-posts__featured">
+              <img
+                src="assets/card-1.jpg"
+                alt=""
+                class="recent-posts__featured-img"
+              />
+              <div class="recent-posts__featured-overlay">
+                <span class="recent-posts__featured-date">Sep 02, 2019</span>
+                <p class="recent-posts__featured-text">
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quia quaerat ex odio ut vero nihil omnis, nesciunt doloribus quod unde architecto, maxime ea incidunt fugit.
+                </p>
+              </div>
+            </a>
+
+            <div class="recent-posts__row">
+              <article class="recent-posts__card">
+                <div class="recent-posts__thumb">
+                  <img src="assets/card-2.jpg" alt="" />
+                </div>
+                <span class="recent-posts__card-date">Sep 02, 2019</span>
+                <p class="recent-posts__card-title">
+                  Lorem ipsum dolor sit amet consectetur, adipisicing elit. Eius ut, vero nulla impedit reprehenderit saepe.
+                </p>
+              </article>
+
+              <article class="recent-posts__card">
+                <div class="recent-posts__thumb">
+                  <img src="assets/card-3.jpg" alt="" />
+                </div>
+                <span class="recent-posts__card-date">Sep 02, 2019</span>
+                <p class="recent-posts__card-title">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam iusto obcaecati similique.
+                </p>
+              </article>
+            </div>
+
+            <div class="recent-posts__row">
+              <article class="recent-posts__card">
+                <div class="recent-posts__thumb">
+                  <img src="assets/card-4.jpg" alt="" />
+                </div>
+                <span class="recent-posts__card-date">Sep 02, 2019</span>
+                <p class="recent-posts__card-title">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat nesciunt aliquam eum, dolore obcaecati est!
+                </p>
+              </article>
+
+              <article class="recent-posts__card">
+                <div class="recent-posts__thumb">
+                  <img src="assets/card-1.jpg" alt="" />
+                </div>
+                <span class="recent-posts__card-date">Sep 02, 2019</span>
+                <p class="recent-posts__card-title">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae modi voluptatibus pariatur.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <aside class="popular-posts">
+            <h2 class="popular-posts__title">Popular Posts</h2>
+
+            <ul class="popular-posts__list">
+              <li class="popular-posts__item">
+                <div class="popular-posts__thumb">
+                  <img src="assets/card-2.jpg" alt="" />
+                </div>
+                <p class="popular-posts__item-title">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore, nisi!
+                </p>
+              </li>
+              <li class="popular-posts__item">
+                <div class="popular-posts__thumb">
+                  <img src="assets/card-3.jpg" alt="" />
+                </div>
+                <p class="popular-posts__item-title">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore, quibusdam?
+                </p>
+              </li>
+              <li class="popular-posts__item">
+                <div class="popular-posts__thumb">
+                  <img src="assets/card-4.jpg" alt="" />
+                </div>
+                <p class="popular-posts__item-title">
+                  Lorem ipsum dolor, sit amet consectetur adipisicing elit. Neque, architecto.
+                </p>
+              </li>
+              <li class="popular-posts__item">
+                <div class="popular-posts__thumb">
+                  <img src="assets/card-1.jpg" alt="" />
+                </div>
+                <p class="popular-posts__item-title">
+                  Lorem ipsum, dolor sit amet consectetur adipisicing elit. Odio, amet?
+                </p>
+              </li>
+              <li class="popular-posts__item">
+                <div class="popular-posts__thumb">
+                  <img src="assets/card-2.jpg" alt="" />
+                </div>
+                <p class="popular-posts__item-title">
+                 Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolor, ad?
+                </p>
+              </li>
+            </ul>
+          </aside>
+        </section>
+      </section>
+
+      <section class="magazine-grid">
+        <h2 class="heading-mag">Grid Implementation</h2>
+        <section class="featured-box-grid">
+          <a href="#" class="featured-box-grid__card">
+            <img
+              src="assets/card-1.jpg"
+              alt=""
+              class="featured-box-grid__img"
+            />
+            <div class="featured-box-grid__overlay">
+              <span class="featured-box-grid__date">Sep 02, 2019</span>
+              <p class="featured-box-grid__text">
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Porro soluta explicabo adipisci architecto dicta! Voluptatem!
+              </p>
+            </div>
+          </a>
+
+          <a href="#" class="featured-box-grid__card">
+            <img
+              src="assets/card-2.jpg"
+              alt=""
+              class="featured-box-grid__img"
+            />
+            <div class="featured-box-grid__overlay">
+              <span class="featured-box-grid__date">Sep 02, 2019</span>
+              <p class="featured-box-grid__text">
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Molestias, doloribus!
+              </p>
+            </div>
+          </a>
+
+          <a href="#" class="featured-box-grid__card">
+            <img
+              src="assets/card-3.jpg"
+              alt=""
+              class="featured-box-grid__img"
+            />
+            <div class="featured-box-grid__overlay">
+              <span class="featured-box-grid__date">Sep 02, 2019</span>
+              <p class="featured-box-grid__text">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas itaque maiores ipsam sapiente quae ducimus nobis.
+              </p>
+            </div>
+          </a>
+
+          <a href="#" class="featured-box-grid__card">
+            <img
+              src="assets/card-4.jpg"
+              alt=""
+              class="featured-box-grid__img"
+            />
+            <div class="featured-box-grid__overlay">
+              <span class="featured-box-grid__date">Sep 02, 2019</span>
+              <p class="featured-box-grid__text">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus, porro.
+              </p>
+            </div>
+          </a>
+        </section>
+
+        <section class="content-wrapper-grid">
+          <div class="recent-posts-grid">
+            <h2 class="recent-posts-grid__title">Recent Posts</h2>
+
+            <a href="#" class="recent-posts-grid__featured">
+              <img
+                src="assets/card-1.jpg"
+                alt=""
+                class="recent-posts-grid__featured-img"
+              />
+              <div class="recent-posts-grid__featured-overlay">
+                <span class="recent-posts-grid__featured-date"
+                  >Sep 02, 2019</span
+                >
+                <p class="recent-posts-grid__featured-text">
+                  Lorem, ipsum dolor sit amet consectetur adipisicing elit. Expedita molestias architecto perspiciatis consequatur provident blanditiis.
+                </p>
+              </div>
+            </a>
+
+            <div class="recent-posts-grid__row">
+              <article class="recent-posts-grid__card">
+                <div class="recent-posts-grid__thumb">
+                  <img src="assets/card-2.jpg" alt="" />
+                </div>
+                <span class="recent-posts-grid__card-date">Sep 02, 2019</span>
+                <p class="recent-posts-grid__card-title">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam alias minus facilis tempora est officiis.
+                </p>
+              </article>
+
+              <article class="recent-posts-grid__card">
+                <div class="recent-posts-grid__thumb">
+                  <img src="assets/card-3.jpg" alt="" />
+                </div>
+                <span class="recent-posts-grid__card-date">Sep 02, 2019</span>
+                <p class="recent-posts-grid__card-title">
+                  Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nemo expedita facere totam provident quas exercitationem!
+                </p>
+              </article>
+            </div>
+
+            <div class="recent-posts-grid__row">
+              <article class="recent-posts-grid__card">
+                <div class="recent-posts-grid__thumb">
+                  <img src="assets/card-4.jpg" alt="" />
+                </div>
+                <span class="recent-posts-grid__card-date">Sep 02, 2019</span>
+                <p class="recent-posts-grid__card-title">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat fuga iure corrupti perspiciatis eligendi ratione.
+                </p>
+              </article>
+
+              <article class="recent-posts-grid__card">
+                <div class="recent-posts-grid__thumb">
+                  <img src="assets/card-1.jpg" alt="" />
+                </div>
+                <span class="recent-posts-grid__card-date">Sep 02, 2019</span>
+                <p class="recent-posts-grid__card-title">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt, commodi nostrum dolorum reprehenderit ullam at.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <aside class="popular-posts-grid">
+            <h2 class="popular-posts-grid__title">Popular Posts</h2>
+
+            <ul class="popular-posts-grid__list">
+              <li class="popular-posts-grid__item">
+                <div class="popular-posts-grid__thumb">
+                  <img src="assets/card-2.jpg" alt="" />
+                </div>
+                <p class="popular-posts-grid__item-title">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa modi deserunt velit distinctio deleniti eius!
+                </p>
+              </li>
+              <li class="popular-posts-grid__item">
+                <div class="popular-posts-grid__thumb">
+                  <img src="assets/card-3.jpg" alt="" />
+                </div>
+                <p class="popular-posts-grid__item-title">
+                  Lorem ipsum, dolor sit amet consectetur adipisicing elit. Possimus aperiam esse, deleniti obcaecati error illo?
+                </p>
+              </li>
+              <li class="popular-posts-grid__item">
+                <div class="popular-posts-grid__thumb">
+                  <img src="assets/card-4.jpg" alt="" />
+                </div>
+                <p class="popular-posts-grid__item-title">
+                  Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quam asperiores animi, nulla odio distinctio vero.
+                </p>
+              </li>
+              <li class="popular-posts-grid__item">
+                <div class="popular-posts-grid__thumb">
+                  <img src="assets/card-1.jpg" alt="" />
+                </div>
+                <p class="popular-posts-grid__item-title">
+                  Lorem, ipsum dolor sit amet consectetur adipisicing elit. Minus ut neque, cupiditate sint sit ullam.
+                </p>
+              </li>
+              <li class="popular-posts-grid__item">
+                <div class="popular-posts-grid__thumb">
+                  <img src="assets/card-2.jpg" alt="" />
+                </div>
+                <p class="popular-posts-grid__item-title">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse excepturi deserunt eaque ipsam quod molestiae.
+                </p>
+              </li>
+            </ul>
+          </aside>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
